@@ -31,7 +31,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: ghcr.io/jeysibn/monikey-v2-api:sha-9bbf5d67597e6a9bb79c4df44ba43dbcfe5554c9
+          image: ghcr.io/jeysibn/monikey-v2-api:sha-3461a9d52b07d74558b15bdc28eda2b81ac9545d
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
@@ -106,7 +106,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: ghcr.io/jeysibn/monikey-v2-frontend:sha-9bbf5d67597e6a9bb79c4df44ba43dbcfe5554c9
+          image: ghcr.io/jeysibn/monikey-v2-frontend:sha-3461a9d52b07d74558b15bdc28eda2b81ac9545d
           imagePullPolicy: IfNotPresent
           ports:
             - name: http

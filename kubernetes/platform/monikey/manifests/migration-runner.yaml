@@ -8,8 +8,8 @@ metadata:
     argocd.argoproj.io/sync-wave: "-2"
     argocd.argoproj.io/hook-delete-policy: BeforeHookCreation
 data:
-  MONIKEY_MIGRATION_ADOPT: "false"
-  MONIKEY_MIGRATION_APPLY: "false"
+  MONIKEY_MIGRATION_ADOPT: "true"
+  MONIKEY_MIGRATION_APPLY: "true"
 
 ---
 apiVersion: batch/v1
@@ -33,7 +33,7 @@ spec:
       restartPolicy: Never
       containers:
         - name: migrate
-          image: ghcr.io/jeysibn/monikey-v2-api:sha-9bbf5d67597e6a9bb79c4df44ba43dbcfe5554c9
+          image: ghcr.io/jeysibn/monikey-v2-api:sha-3461a9d52b07d74558b15bdc28eda2b81ac9545d
           imagePullPolicy: IfNotPresent
           command: ["python", "/app/database/migrate.py"]
           env:
